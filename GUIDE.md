@@ -8,7 +8,7 @@ Work in a new folder outside this repository. `example/` holds the full source o
 4. **Check.** `python3 render.py s` makes `sheet.png` (set its times to one or two per scene). Look at it. Fix anything broken, unreadable, hidden by captions or unclear before the full render.
 5. **Finish.** `python3 render.py v`, `python3 mix.py` (fit rain, clicks and hits to the story), then `finish.sh`, which must pass. Look at a few frames of `final.mp4`.
 6. **Link.** `publish_file.sh final.mp4 slug` prints the link to upload from. The link must answer 200 before use.
-7. **Log.** Add one line to `LOG.md` on main: date, title, premise, narrator, places, ending, YouTube video id.
+7. **Log.** Add one line to `LOG.md` on main: date, title, premise, narrator, places, ending, and when it is posted.
 
-Title: under 70 characters, first-person or a plain eerie statement, not clickbait. Description: one or two sentences plus `#shorts #scarystories #horror`. Category 24, not made for kids, language en.
+Title: under 70 characters, first-person or a plain eerie statement, not clickbait. Description: one or two sentences plus `#shorts #scarystories #horror`. Category 24, not made for kids, labeled as AI-generated on every platform. On Instagram use `#scarystories #horror #creepy` instead.
 Never write personal details about the channel owner here. This repository is public.
