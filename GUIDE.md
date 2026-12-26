@@ -12,3 +12,14 @@ Work in a new folder outside this repository. `example/` holds the full source o
 
 Title: under 70 characters, first-person or a plain eerie statement, not clickbait. Description: one or two sentences plus `#shorts #scarystories #horror`. Category 24, not made for kids, labeled as AI-generated on every platform. On Instagram use `#scarystories #horror #creepy` instead.
 Never write personal details about the channel owner here. This repository is public.
+
+## Captions and hashtags
+
+Write a new caption for every story. This section replaces the shorter description rule above.
+
+1. **Hook:** one or two sentences that set up the story and stop before the ending. Use the words people search for where they fit naturally (scary story, haunted, creepy), and name the story's own hook (radio, elevator, lake).
+2. **Question:** one real question about the choice in this story, easy to answer in a few words. Change its shape from day to day. Never "like if", "tag three friends" or "comment YES".
+3. **Follow line:** YouTube: "A new original scary story every night at 8 PM ET. Subscribe so you don't miss the next one." Instagram: "New original scary story every night at 8 PM ET. Follow for the next one."
+4. **Hashtags:** exactly 5, at the end. YouTube: `#shorts #scarystories` plus three. Instagram never more than 5 (its limit): `#scarystories` plus four. Pick two or three broad (#horrorstories #creepystories #horrorshorts #horrorreels #scarystory) and one or two about this story (#hauntedhouse #nightshift #deepwater). Change the set daily. No unrelated trending tags, no #viral or #fyp.
+
+Never say or hint that the story is true. Put a blank line between the parts.
