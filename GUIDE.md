@@ -2,7 +2,7 @@
 
 Work in a new folder outside this repository. `example/` holds the full source of the first Short.
 
-1. **Story.** Original fiction only, 115-140 spoken words, 45-57 seconds. A hook in the first sentence, one clear strange rule, two or three escalations, a last line that turns it. Dread, not gore. No real people, brands, existing characters or retold known stories (creepypasta included), no suicide or self-harm, no sexual content, no children being hurt. Read `LOG.md` and use a different premise, place, narrator and ending from every entry there.
+1. **Story.** Original fiction only, 80-105 spoken words, 32-42 seconds. The strange thing itself is said in the first sentence and shown in the first picture, within 2 seconds: no scene-setting first. Something new happens at least every 6 seconds, one clear strange rule, two or three escalations, a last line that turns it. Dread, not gore. No real people, brands, existing characters or retold known stories (creepypasta included), no suicide or self-harm, no sexual content, no children being hurt. Read `LOG.md` and use a different premise, place, narrator and ending from every entry there.
 2. **Voice.** Run `setup.sh` in the work folder, copy the four example files there, and replace the lines in `tts.py`. Vary the narrator (am_michael, af_heart, bm_george, bf_emma, am_onyx). Write numbers as words. Print the cue times.
 3. **Pictures.** Draw NEW scenes for this story, 6-9 of them, each showing what is being said. Reuse only the helpers in `draw.py` (R, P, V, G, T, window, surf, arr); do not reuse the example's radio, street, house 12 or man at the window. Keep the look: flat illustrated shapes, dark blue-green night, one warm light, film grain, slow camera moves. Change the `S` and `cam` tables and scene effects in `render.py` to match. Keep captions in the 1290-1550 band and keep important things above y=1250.
 4. **Check.** `python3 render.py s` makes `sheet.png` (set its times to one or two per scene). Look at it. Fix anything broken, unreadable, hidden by captions or unclear before the full render.
@@ -23,3 +23,7 @@ Write a new caption for every story. This section replaces the shorter descripti
 4. **Hashtags:** exactly 5, at the end. YouTube: `#shorts #scarystories` plus three. Instagram never more than 5 (its limit): `#scarystories` plus four. Pick two or three broad (#horrorstories #creepystories #horrorshorts #horrorreels #scarystory) and one or two about this story (#hauntedhouse #nightshift #deepwater). Change the set daily. No unrelated trending tags, no #viral or #fyp.
 
 Never say or hint that the story is true. Put a blank line between the parts.
+
+## What the numbers say
+
+- 2026-12-27: first Short (54 s) had 57 views and about 0.2 hours of watch time, roughly 13 seconds a view. Viewers leave early, so stories are now shorter and open on the strange thing. Small sample: check again after a week.
